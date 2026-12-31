@@ -68,6 +68,9 @@ git branch -vv
 
 ### 个人仓库的目录约定
 
+课程 GitLab 按下图组织。判题构建 [35489](https://osd.etao.net/dashboard/builds/threads-build-35489/) 明确检查 `pintos/src/threads/Makefile` 和 `pintos/src/threads/thread.c`。因此提交实验三时，将 `threads/` 放在 `pintos/src/` 下面，并保留同一源码树里的构建依赖。
+
+
 ```text
 aaa/
 ├── README.md
