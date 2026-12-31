@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="325" viewBox="0 0 920 325" role="img" aria-labelledby="title desc">
+  <title id="title">Pintos 线程状态与调度路径</title>
+  <desc id="desc">就绪线程由调度器选中后运行。让出 CPU 或被抢占时回到就绪队列。运行线程可等待事件而阻塞，事件就绪后重新排队，也可在任务完成后退出。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#36506b"/>
+    </marker>
+  </defs>
+  <rect width="920" height="325" rx="14" fill="#f6f8fb"/>
+  <g fill="#142c45" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <text x="36" y="42" font-size="24" font-weight="700">Pintos 线程状态与调度路径</text>
+    <g fill="none" stroke="#36506b" stroke-width="2" marker-end="url(#arrow)">
+      <path d="M227 106H359"/>
+      <path d="M361 151H229"/>
+      <path d="M536 128H686"/>
+      <path d="M450 169V238"/>
+      <path d="M361 269H145V171"/>
+    </g>
+    <g fill="#e6eef8" stroke="#36506b">
+      <rect x="62" y="87" width="165" height="82" rx="8"/>
+      <rect x="361" y="87" width="175" height="82" rx="8"/>
+      <rect x="688" y="87" width="166" height="82" rx="8"/>
+      <rect x="361" y="240" width="175" height="58" rx="8"/>
+    </g>
+    <g font-size="21" font-weight="700" text-anchor="middle">
+      <text x="145" y="123">就绪</text>
+      <text x="449" y="123">运行</text>
+      <text x="771" y="123">退出</text>
+      <text x="449" y="276">阻塞</text>
+    </g>
+    <g font-size="15" text-anchor="middle">
+      <text x="145" y="147">READY</text>
+      <text x="449" y="147">RUNNING</text>
+      <text x="771" y="147">DYING</text>
+      <text x="293" y="96">调度选中</text>
+      <text x="293" y="175">让出或被抢占</text>
+      <text x="612" y="116">任务结束</text>
+      <text x="526" y="207">睡眠或等待同步</text>
+      <text x="259" y="257">事件就绪或计时到期</text>
+    </g>
+  </g>
+</svg>
