@@ -29,7 +29,7 @@ command -v gcc make clang gdb perl qemu-system-i386 git
 
 如果 `apt update` 失败，优先检查虚拟机联网、系统时间和软件源报错，按配置恢复可用软件源。Ubuntu 里的服务器和依赖安装步骤可参考 [Ubuntu OpenSSH 文档](https://ubuntu.com/server/docs/how-to/security/openssh-server/)。
 
-3. 在 Windows PowerShell 连接虚拟机。SSH连接具体参考https://blog.csdn.net/qq_57903239/article/details/127499784。重启后地址可能改变，以 Ubuntu 控制台显示为准。
+3. 在 Windows PowerShell 连接虚拟机。SSH连接具体参考https://blog.csdn.net/qq_57903239/article/details/127499784   重启后地址可能改变，以 Ubuntu 控制台显示为准。
 
 本文用户名设置为 'root' ,虚拟IP地址为'192.168.142.129'
 
